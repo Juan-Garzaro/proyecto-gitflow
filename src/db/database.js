@@ -30,3 +30,5 @@ db.serialize(() => {
 });
 
 module.exports = db;
+console.log("Feature websocket activa: módulo en desarrollo");
+
